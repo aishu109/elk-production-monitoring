@@ -1,0 +1,2 @@
+# Kibana dashboard walkthrough
+Create data view `api-logs-*`, select `@timestamp`, and choose Last 15 minutes. In Discover try `level: ERROR`, `service: "payments-api" and status_code >= 500`, and `latency_ms >= 1000`. Create Lens panels: count over time, count split by service, 95th percentile latency by service, and error count filtered by `status_code >= 500`. Save and combine into a dashboard. Compare normal and incident runs; narrow time ranges to separate them. Export your dashboard after you build it. No exported dashboard is supplied.
